@@ -1,0 +1,11 @@
+venv/
+**/venv/
+
+*.csv
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.pdf
